@@ -1,0 +1,1 @@
+{"description":"Throwaway demo app for the Dravon Phase 2 coding-agent test.","license":"MIT","main":"index.js","name":"dravon-agent-demo","scripts":{"test":"node --test"},"version":"0.1.0"}
